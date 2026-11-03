@@ -1,6 +1,21 @@
 # Azrinfreeman
 
-I build desktop tools, mobile apps, and interactive learning software. My projects span C#/.NET, Flutter/Dart, React, and Unity, with a focus on practical interfaces and educational activities in Bahasa Melayu and Jawi.
+I'm a software developer building backend integrations, desktop tools, mobile apps, and interactive learning software. My work spans PHP/MySQL, REST APIs, C#/.NET, Flutter/Dart, React, and Unity, with projects including educational activities in Bahasa Melayu and Jawi.
+
+## Backend and API experience
+
+- **PHP development:** Built database-connected dashboards and login/registration features in academic, personal, and freelance projects.
+- **REST API development:** Developed PHP backend APIs for Stripe subscription integration in a Unity application, including server-side subscription status checks and validation.
+- **API integration:** Connected Flutter and Unity applications to existing REST APIs and MySQL-backed systems, including collaborative work with frontend developers.
+
+## Technical skills
+
+| Area | Skills and technologies |
+| --- | --- |
+| Backend & databases | PHP, MySQL, SQL, REST API development and integration, HTTP, JSON, Stripe API |
+| Web & mobile | React, JavaScript, Flutter, Dart, Android |
+| Desktop & interactive apps | C#, .NET, Unity, WebSockets |
+| Development workflow | Git/GitHub, debugging, testing, AI-assisted development |
 
 ## Selected projects
 
