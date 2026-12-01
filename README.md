@@ -29,9 +29,9 @@
 ### [Monitor Remote](https://github.com/Azrinfreeman/Monitor-Remote)
 <a href="https://github.com/Azrinfreeman/Monitor-Remote"><img src="https://raw.githubusercontent.com/Azrinfreeman/Monitor-Remote/main/docs/remote-desktop-demo.png" alt="Monitor Remote phone interface" height="260" /></a>
 
-**Turns a phone browser into a PC remote.** ASP.NET Core server streams the screen over WebSockets and takes touch, keyboard and volume input. A WinForms launcher handles QR pairing and permissions. No app install, no cloud.
+**Turns a phone browser into a PC remote.** An ASP.NET Core server streams the screen and PC sound over WebSockets and takes touch, keyboard, volume and scheduled shutdown commands. A WinUI 3 app handles QR pairing and permissions. Local network only by default, optional HTTPS, Windows installer.
 
-`C#` `.NET 10` `ASP.NET Core` `WebSockets` `JavaScript`
+`C#` `.NET 10` `ASP.NET Core` `WebSockets` `WinUI 3` · [⬇️ Download](https://github.com/Azrinfreeman/Monitor-Remote/releases/latest)
 
 </td>
 </tr>
